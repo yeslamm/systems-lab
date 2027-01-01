@@ -1,0 +1,4 @@
+- [x] allocating memory
+- [x] reading/writing files
+- [x] IPC
+- [x] precise control over memory protection
